@@ -9,6 +9,9 @@
 <a href="mailto:bechakhaled1932@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/PFE-2027-success?style=for-the-badge" alt="PFE 2027" />
 
+<br/><br/>
+<img src="./assets/devops-keywords.svg" alt="Mots-clés DevOps" width="100%" />
+
 </div>
 
 
