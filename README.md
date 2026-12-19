@@ -105,3 +105,41 @@ Open to work → PFE 2027 🚀
   <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
   <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
 </p>
+
+## 🚀 Projets phares
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🏁 Code Clash : DOMjudge (ACM ENISo)</h3>
+      <p>Déploiement et administration de <b>DOMjudge</b> en <b>Docker Compose</b> sur une VM <b>VMware</b> en mode pont, pour une compétition d'environ <b>100 participants</b>.</p>
+      <ul>
+        <li>Backend Node.js/Express exposant l'IP dynamique de la VM, démarré automatiquement par un service <b>systemd</b></li>
+        <li>Page d'accueil React/TypeScript servie via <b>nginx</b></li>
+      </ul>
+      <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
+      <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" alt="VMware" />
+      <img src="https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="nginx" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    </td>
+    <td valign="top" width="50%">
+      <h3>🌦️ Plateforme météo de la Tunisie</h3>
+      <p>Collecte toutes les 30 min de la météo en temps réel des <b>24 gouvernorats</b> (API OpenWeatherMap), avec historique et graphiques interactifs.</p>
+      <ul>
+        <li>Déploiement cloud complet avec <b>CI/CD automatique via GitLab</b></li>
+        <li>Front-end sur Vercel, back-end sur Render</li>
+      </ul>
+      <img src="https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI/CD" />
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>📦 Gestion du stock de cartes RADIO (Ericsson Tunisie)</h3>
+      <p>Plateforme full-stack remplaçant un suivi Excel du stock de cartes RADIO dans les régions tunisiennes.</p>
+      <ul>
