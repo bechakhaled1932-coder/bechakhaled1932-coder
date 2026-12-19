@@ -143,3 +143,56 @@ Open to work → PFE 2027 🚀
       <h3>📦 Gestion du stock de cartes RADIO (Ericsson Tunisie)</h3>
       <p>Plateforme full-stack remplaçant un suivi Excel du stock de cartes RADIO dans les régions tunisiennes.</p>
       <ul>
+        <li>Authentification <b>JWT</b>, contrôle d'accès par rôles (RBAC)</li>
+        <li>Synchronisation <b>WebSocket</b> et visualisation du stock par région avec Leaflet.js</li>
+        <li>Base PostgreSQL conteneurisée avec <b>Docker</b></li>
+      </ul>
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+    </td>
+    <td valign="top" width="50%">
+      <h3>🌱 Irrigation intelligente : pipeline en flux + agent LLM</h3>
+      <p>Pipeline de streaming sur les données de <b>24 capteurs d'humidité du sol</b> (Big Data II).</p>
+      <ul>
+        <li>Kafka + Spark Structured Streaming : fenêtres de 10 min avec watermark, archivage Parquet</li>
+        <li>Agent LangChain (Qwen via Ollama) qui rédige un rapport pour l'agriculteur, sans jamais actionner de vanne</li>
+        <li>Agent de questions-réponses sur l'archive historique</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
+      <img src="https://img.shields.io/badge/Spark_Streaming-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Spark" />
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+      <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🤖 Assistant administratif intelligent (ENISo AI Pilot)</h3>
+      <p>Assistant conversationnel <b>RAG</b> automatisant l'accès aux informations administratives de l'ENISo.</p>
+      <ul>
+        <li>Mistral 7B déployé en local via Ollama</li>
+        <li>Détection automatique de la langue (6+ langues), authentification JWT, conversations persistées dans MongoDB</li>
+        <li>Déploiement sur Streamlit Cloud</li>
+      </ul>
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+    </td>
+    <td valign="top" width="50%">
+      <h3>🛡️ HuginnWatch : sécurité réseau (Sotetel)</h3>
+      <p>Plateforme web de surveillance et d'analyse des vulnérabilités réseau pour les administrateurs système.</p>
+      <ul>
+        <li>Scans <b>Nmap</b> automatisés et analyse des <b>CVE</b> via l'API NVD</li>
+        <li>Interfaces d'administration Django et Streamlit</li>
+        <li>Chatbot et modèle d'IA pour interpréter les résultats des scans</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+      <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" alt="Nmap" />
+    </td>
+  </tr>
+</table>
