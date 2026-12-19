@@ -34,6 +34,11 @@ $ cat status.txt
 Open to work → PFE 2027 🚀
 ```
 
+## ⚙️ Mon workflow DevOps
+
+<div align="center">
+  <img src="./assets/devops-pipeline.svg" alt="Pipeline DevOps animé" width="100%" />
+</div>
 
 ## 🛠️ Stack technique
 
