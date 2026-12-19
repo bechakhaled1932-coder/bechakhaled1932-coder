@@ -1,11 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Khaled%20Becha&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Étudiant%20ingénieur%20·%20DevOps%20%26%20Infrastructure&descSize=20&descAlignY=58" alt="Bannière Khaled Becha" />
-
-<a href="https://github.com/bechakhaled1932-coder">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=2EA043&center=true&vCenter=true&width=760&height=50&lines=docker+compose+up+-d+🐳;CI%2FCD+avec+GitLab+CI+%26+GitHub+Actions+⚙️;Du+déploiement+à+la+supervision+🚀;IA+appliquée+%7C+LLM+%7C+Big+Data+🤖;Cybersécurité+%26+sécurité+réseau+🔐;Cherche+un+PFE+de+6+mois+·+début+2027+🎯" alt="Texte animé" />
-</a>
+<img src="./assets/banner.svg" alt="Khaled Becha - DevOps et Infrastructure" width="100%" />
 
 <br/>
 
