@@ -202,3 +202,25 @@ Open to work → PFE 2027 🚀
     </td>
   </tr>
 </table>
+
+## 📊 Activité GitHub
+
+<div align="center">
+
+<img src="https://img.shields.io/github/followers/bechakhaled1932-coder?style=for-the-badge&logo=github&label=Followers" alt="Followers" />
+<img src="https://img.shields.io/github/stars/bechakhaled1932-coder?style=for-the-badge&logo=github&label=Stars" alt="Stars" />
+
+<br/><br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=bechakhaled1932-coder&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Statistiques GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bechakhaled1932-coder&layout=compact&theme=github_dark&hide_border=true" alt="Langages les plus utilisés" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bechakhaled1932-coder/bechakhaled1932-coder/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bechakhaled1932-coder/bechakhaled1932-coder/output/github-snake.svg" />
+  <img alt="Graphique de contributions animé" src="https://raw.githubusercontent.com/bechakhaled1932-coder/bechakhaled1932-coder/output/github-snake.svg" />
+</picture>
+
+</div>
