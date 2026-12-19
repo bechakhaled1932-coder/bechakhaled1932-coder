@@ -117,6 +117,7 @@ Open to work → PFE 2027 🚀
         <li>Backend Node.js/Express exposant l'IP dynamique de la VM, démarré automatiquement par un service <b>systemd</b></li>
         <li>Page d'accueil React/TypeScript servie via <b>nginx</b></li>
       </ul>
+      <p><a href="https://github.com/acm-eniso-coders/Domjudge"><img src="https://img.shields.io/badge/Voir_le_code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code source Domjudge" /></a></p>
       <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
       <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" alt="VMware" />
       <img src="https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="nginx" />
@@ -130,6 +131,7 @@ Open to work → PFE 2027 🚀
         <li>Déploiement cloud complet avec <b>CI/CD automatique via GitLab</b></li>
         <li>Front-end sur Vercel, back-end sur Render</li>
       </ul>
+      <p><a href="https://gitlab.com/bechakhaled1932-coder/weather_project"><img src="https://img.shields.io/badge/Voir_le_code-GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="Code source météo" /></a></p>
       <img src="https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI/CD" />
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
@@ -147,6 +149,7 @@ Open to work → PFE 2027 🚀
         <li>Synchronisation <b>WebSocket</b> et visualisation du stock par région avec Leaflet.js</li>
         <li>Base PostgreSQL conteneurisée avec <b>Docker</b></li>
       </ul>
+      <p><a href="https://github.com/bechakhaled1932-coder/stage_ericcson"><img src="https://img.shields.io/badge/Voir_le_code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code source RADIO" /></a></p>
       <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -160,6 +163,7 @@ Open to work → PFE 2027 🚀
         <li>Agent LangChain (Qwen via Ollama) qui rédige un rapport pour l'agriculteur, sans jamais actionner de vanne</li>
         <li>Agent de questions-réponses sur l'archive historique</li>
       </ul>
+      <p><a href="https://github.com/bechakhaled1932-coder/Irrigation_intelligente"><img src="https://img.shields.io/badge/Voir_le_code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code source irrigation" /></a></p>
       <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
       <img src="https://img.shields.io/badge/Spark_Streaming-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Spark" />
       <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
@@ -176,6 +180,7 @@ Open to work → PFE 2027 🚀
         <li>Détection automatique de la langue (6+ langues), authentification JWT, conversations persistées dans MongoDB</li>
         <li>Déploiement sur Streamlit Cloud</li>
       </ul>
+      <p><a href="https://github.com/bechakhaled1932-coder/RAG"><img src="https://img.shields.io/badge/Voir_le_code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code source RAG" /></a></p>
       <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
       <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
@@ -189,6 +194,7 @@ Open to work → PFE 2027 🚀
         <li>Interfaces d'administration Django et Streamlit</li>
         <li>Chatbot et modèle d'IA pour interpréter les résultats des scans</li>
       </ul>
+      <p><a href="https://github.com/bechakhaled1932-coder/HuginnWatch"><img src="https://img.shields.io/badge/Voir_le_code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code source HuginnWatch" /></a></p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
