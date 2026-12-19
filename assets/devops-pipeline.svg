@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Pipeline DevOps : Code, Build, Test, Container, Deploy, Monitor">
+  <rect width="900" height="200" rx="12" fill="#0d1117"/>
+  <text x="450" y="34" text-anchor="middle" font-family="'Courier New', monospace" font-size="16" fill="#8b949e">$ pipeline --run  # du commit à la production</text>
+
+  <!-- Liaisons animées -->
+  <g stroke="#30363d" stroke-width="3" stroke-dasharray="6 6" fill="none">
+    <line x1="130" y1="100" x2="170" y2="100"><animate attributeName="stroke-dashoffset" from="12" to="0" dur="1s" repeatCount="indefinite"/></line>
+    <line x1="280" y1="100" x2="320" y2="100"><animate attributeName="stroke-dashoffset" from="12" to="0" dur="1s" repeatCount="indefinite"/></line>
+    <line x1="430" y1="100" x2="470" y2="100"><animate attributeName="stroke-dashoffset" from="12" to="0" dur="1s" repeatCount="indefinite"/></line>
+    <line x1="580" y1="100" x2="620" y2="100"><animate attributeName="stroke-dashoffset" from="12" to="0" dur="1s" repeatCount="indefinite"/></line>
+    <line x1="730" y1="100" x2="770" y2="100"><animate attributeName="stroke-dashoffset" from="12" to="0" dur="1s" repeatCount="indefinite"/></line>
+  </g>
+
+  <!-- Étapes (chacune s'allume au passage du point) -->
+  <g font-family="'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <rect x="20" y="70" width="110" height="60" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2">
+      <animate attributeName="stroke" values="#30363d;#2ea043;#30363d;#30363d" keyTimes="0;0.08;0.2;1" dur="6s" begin="0s" repeatCount="indefinite"/></rect>
+    <text x="75" y="106" font-size="18" font-weight="600" fill="#ffffff">Code</text>
+    <text x="75" y="152" font-size="13" fill="#8b949e">Git</text>
+
+    <rect x="170" y="70" width="110" height="60" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2">
+      <animate attributeName="stroke" values="#30363d;#2ea043;#30363d;#30363d" keyTimes="0;0.08;0.2;1" dur="6s" begin="1.05s" repeatCount="indefinite"/></rect>
+    <text x="225" y="106" font-size="18" font-weight="600" fill="#ffffff">Build</text>
+    <text x="225" y="152" font-size="13" fill="#8b949e">GitLab CI</text>
+
+    <rect x="320" y="70" width="110" height="60" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2">
+      <animate attributeName="stroke" values="#30363d;#2ea043;#30363d;#30363d" keyTimes="0;0.08;0.2;1" dur="6s" begin="2.1s" repeatCount="indefinite"/></rect>
+    <text x="375" y="106" font-size="18" font-weight="600" fill="#ffffff">Test</text>
+    <text x="375" y="152" font-size="13" fill="#8b949e">GitHub Actions</text>
+
+    <rect x="470" y="70" width="110" height="60" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2">
+      <animate attributeName="stroke" values="#30363d;#2ea043;#30363d;#30363d" keyTimes="0;0.08;0.2;1" dur="6s" begin="3.15s" repeatCount="indefinite"/></rect>
+    <text x="525" y="106" font-size="18" font-weight="600" fill="#ffffff">Container</text>
+    <text x="525" y="152" font-size="13" fill="#8b949e">Docker Compose</text>
+
+    <rect x="620" y="70" width="110" height="60" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2">
+      <animate attributeName="stroke" values="#30363d;#2ea043;#30363d;#30363d" keyTimes="0;0.08;0.2;1" dur="6s" begin="4.2s" repeatCount="indefinite"/></rect>
+    <text x="675" y="106" font-size="18" font-weight="600" fill="#ffffff">Deploy</text>
+    <text x="675" y="152" font-size="13" fill="#8b949e">nginx · VPS</text>
+
+    <rect x="770" y="70" width="110" height="60" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2">
+      <animate attributeName="stroke" values="#30363d;#2ea043;#30363d;#30363d" keyTimes="0;0.08;0.2;1" dur="6s" begin="5.25s" repeatCount="indefinite"/></rect>
+    <text x="825" y="106" font-size="18" font-weight="600" fill="#ffffff">Monitor</text>
+    <text x="825" y="152" font-size="13" fill="#8b949e">Logs · systemd</text>
+  </g>
+
+  <!-- Point lumineux qui traverse le pipeline -->
+  <circle r="7" fill="#2ea043" cy="100">
+    <animateMotion path="M 20 0 L 880 0" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
