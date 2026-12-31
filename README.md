@@ -20,7 +20,7 @@
 Étudiant en 3ᵉ année du cycle ingénieur en **génie des télécommunications embarquées** à l'**ENISo** (Sousse), orienté **DevOps et infrastructure**.
 
 - 🐳 Conteneurisation et déploiement : Docker, Docker Compose, VMware, Linux, nginx, systemd
-- ⚙️ Pipelines CI/CD avec GitLab CI/CD et GitHub Actions
+- ⚙️ Pipelines CI/CD avec et GitHub Actions
 - 💻 Développement full-stack : Spring Boot, React, FastAPI
 - 🤖 IA appliquée : RAG, agents LLM, pipelines de données en flux (Kafka, Spark)
 - 🔐 Sécurité réseau : Nmap, analyse de CVE, Wireshark
